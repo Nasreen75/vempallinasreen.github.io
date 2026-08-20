@@ -665,7 +665,33 @@
         "Vercel",
         "Responsive UI"
       ]
-    }
+    },
+    {
+  "title": "CampusCare — College Complaint Management System",
+  "sub": "Full-stack helpdesk · department-wise auto-routed complaints with email alerts",
+  "link": "https://campuscare-slev.onrender.com",
+  "repo": "https://github.com/Nasreen75/CampusCare",
+  "deployed": "Live on Render",
+  "bullets": [
+    "Built and deployed a full-stack campus complaint management system with role-based access for students, staff, faculty, workers, and admins — live and running end-to-end in production.",
+    "Designed an automatic department-routing engine that maps each complaint category to the right department head and instantly emails them, cutting manual complaint triage down to zero.",
+    "Implemented secure authentication with bcrypt password hashing and JWT-based sessions, plus rate limiting and Helmet security headers to harden the API against brute-force and common web attacks.",
+    "Built an admin dashboard for assigning, reassigning, and tracking complaint status (pending → in-progress → resolved/rejected) across 11 departments including academic branches like CSE, ECE, EEE, Mechanical, MBA, and MCA.",
+    "Designed a normalized PostgreSQL schema (users, complaints, department_heads) with foreign-key relationships and enum-based status/role tracking to keep queries fast and data consistent as complaints scale.",
+    "Unified the frontend and backend into a single deployable Express service (serving the built React app as static files), eliminating CORS complexity and giving the whole app one production URL instead of two.",
+    "Automated department-head email notifications using Nodemailer, so raising a complaint triggers a real email to the right person without any admin intervention."
+  ],
+  "tags": [
+    "Node.js",
+    "Express.js",
+    "PostgreSQL",
+    "React",
+    "JWT",
+    "bcrypt",
+    "Nodemailer",
+    "Render"
+  ]
+}
   ],
   "certifications": [
     {
